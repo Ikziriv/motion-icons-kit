@@ -1,0 +1,30 @@
+/* ikziriv.com brand token overrides for motion-icons-kit.
+ * Matches ikziriv.com's high-contrast zinc palette, Inter/SF typography,
+ * and expo motion curves.
+ */
+:root, [data-theme="dark"] {
+  --ik-bg: #09090b;
+  --ik-surface: #121214;
+  --ik-surface-solid: #18181b;
+  --ik-border: rgba(255, 255, 255, 0.08);
+  --ik-border-hover: rgba(255, 255, 255, 0.22);
+  --ik-text: #fafafa;
+  --ik-muted: #71717a;
+  --ik-accent: #fafafa;
+  --ik-accent-fg: #09090b;
+  --ik-font-display: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+  --ik-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+  --ik-font-mono: "SF Mono", "Fira Code", "Consolas", monospace;
+}
+
+[data-theme="light"] {
+  --ik-bg: #ffffff;
+  --ik-surface: #fafafa;
+  --ik-surface-solid: #ffffff;
+  --ik-border: rgba(9, 9, 11, 0.08);
+  --ik-border-hover: rgba(9, 9, 11, 0.22);
+  --ik-text: #09090b;
+  --ik-muted: #71717a;
+  --ik-accent: #09090b;
+  --ik-accent-fg: #fafafa;
+}

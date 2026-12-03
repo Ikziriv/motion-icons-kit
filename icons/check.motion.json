@@ -1,0 +1,16 @@
+{
+  "name": "check",
+  "trigger": "mount",
+  "duration_ms": 350,
+  "easing": "ease-out",
+  "elements": [
+    {
+      "index": 0,
+      "keyframes": [
+        { "offset": 0.0, "path_length": 0.0, "opacity": 0.0 },
+        { "offset": 0.2, "opacity": 1.0 },
+        { "offset": 1.0, "path_length": 1.0, "opacity": 1.0 }
+      ]
+    }
+  ]
+}

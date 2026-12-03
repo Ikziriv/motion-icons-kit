@@ -1,0 +1,17 @@
+[package]
+name = "motion-icons-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+description = "Zero-dependency, no_std-compatible core data model and native timeline evaluator for motion-icons-kit"
+
+[features]
+default = []
+registry = []
+
+[lints]
+workspace = true

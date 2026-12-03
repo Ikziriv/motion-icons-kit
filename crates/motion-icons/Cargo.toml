@@ -1,0 +1,29 @@
+[package]
+name = "motion-icons"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+description = "Unified facade crate for motion-icons-kit: zero-dependency animated SVG and native vector icons for Rust SSR, WASM, Tauri, and Native GUIs"
+
+[features]
+default = ["html"]
+css = ["dep:motion-icons-css"]
+html = ["css", "dep:motion-icons-html"]
+web = ["css", "dep:motion-icons-web"]
+native = ["dep:motion-icons-native"]
+registry = ["motion-icons-core/registry"]
+full = ["css", "html", "web", "native", "registry"]
+
+[dependencies]
+motion-icons-core = { version = "0.1.0", path = "../motion-icons-core" }
+motion-icons-css = { version = "0.1.0", path = "../motion-icons-css", optional = true }
+motion-icons-html = { version = "0.1.0", path = "../motion-icons-html", optional = true }
+motion-icons-web = { version = "0.1.0", path = "../motion-icons-web", optional = true }
+motion-icons-native = { version = "0.1.0", path = "../motion-icons-native", optional = true }
+
+[lints]
+workspace = true

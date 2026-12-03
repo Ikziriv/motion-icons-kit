@@ -1,0 +1,48 @@
+{
+  "name": "send",
+  "trigger": "hover",
+  "duration_ms": 360,
+  "easing": "ease-out",
+  "elements": [
+    {
+      "index": 0,
+      "keyframes": [
+        {
+          "offset": 0.0,
+          "translate_x": 0.0,
+          "translate_y": 0.0
+        },
+        {
+          "offset": 0.5,
+          "translate_x": 2.5,
+          "translate_y": -2.5
+        },
+        {
+          "offset": 1.0,
+          "translate_x": 0.0,
+          "translate_y": 0.0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "keyframes": [
+        {
+          "offset": 0.0,
+          "translate_x": 0.0,
+          "translate_y": 0.0
+        },
+        {
+          "offset": 0.5,
+          "translate_x": 2.5,
+          "translate_y": -2.5
+        },
+        {
+          "offset": 1.0,
+          "translate_x": 0.0,
+          "translate_y": 0.0
+        }
+      ]
+    }
+  ]
+}

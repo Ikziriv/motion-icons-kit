@@ -1,0 +1,17 @@
+[package]
+name = "motion-icons-html"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+description = "Ergonomic SSR & HTML builder adapter for Axum, Actix-web, Rocket, Askama, Tera, Maud, and HTMX"
+
+[dependencies]
+motion-icons-core = { version = "0.1.0", path = "../motion-icons-core" }
+motion-icons-css = { version = "0.1.0", path = "../motion-icons-css" }
+
+[lints]
+workspace = true

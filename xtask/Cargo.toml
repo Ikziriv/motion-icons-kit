@@ -1,0 +1,13 @@
+[package]
+name = "xtask"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Codegen CLI that compiles icons/*.svg + *.motion.json into motion-icons-core and CSS"
+
+[dependencies]
+motion-icons-core = { path = "../crates/motion-icons-core", features = ["registry"] }
+motion-icons-css = { path = "../crates/motion-icons-css" }
+
+[lints]
+workspace = true

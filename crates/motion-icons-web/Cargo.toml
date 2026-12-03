@@ -1,0 +1,17 @@
+[package]
+name = "motion-icons-web"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+description = "Reactive prop & CSS helpers for Leptos, Dioxus, Yew, Sycamore, and Tauri webviews"
+
+[dependencies]
+motion-icons-core = { version = "0.1.0", path = "../motion-icons-core" }
+motion-icons-css = { version = "0.1.0", path = "../motion-icons-css" }
+
+[lints]
+workspace = true

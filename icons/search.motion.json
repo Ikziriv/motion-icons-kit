@@ -1,0 +1,52 @@
+{
+  "name": "search",
+  "trigger": "hover",
+  "duration_ms": 360,
+  "easing": "ease-in-out",
+  "origin": [
+    11.0,
+    11.0
+  ],
+  "elements": [
+    {
+      "index": 0,
+      "keyframes": [
+        {
+          "offset": 0.0,
+          "rotate_deg": 0.0,
+          "scale": 1.0
+        },
+        {
+          "offset": 0.5,
+          "rotate_deg": -12.0,
+          "scale": 1.08
+        },
+        {
+          "offset": 1.0,
+          "rotate_deg": 0.0,
+          "scale": 1.0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "keyframes": [
+        {
+          "offset": 0.0,
+          "rotate_deg": 0.0,
+          "scale": 1.0
+        },
+        {
+          "offset": 0.5,
+          "rotate_deg": -12.0,
+          "scale": 1.08
+        },
+        {
+          "offset": 1.0,
+          "rotate_deg": 0.0,
+          "scale": 1.0
+        }
+      ]
+    }
+  ]
+}
